@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <path
+    d="M 378 80
+       C 365 72 320 120 285 220
+       C 245 330 195 365 140 365
+       C 85 365 70 315 70 270
+       C 70 205 125 185 170 185
+       C 235 185 260 250 260 300
+       C 260 380 295 405 335 405
+       C 375 405 380 370 380 355"
+    fill="none"
+    stroke="#4D7BF3"
+    stroke-width="36"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>

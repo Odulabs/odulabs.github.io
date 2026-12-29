@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 500'><path d='M378 80 C365 72 320 120 285 220 C245 330 195 365 140 365 C85 365 70 315 70 270 C70 205 125 185 170 185 C235 185 260 250 260 300 C260 380 295 405 335 405 C375 405 380 370 380 355' fill='none' stroke='%234D7BF3' stroke-width='40' stroke-linecap='round' stroke-linejoin='round'/></svg>" width="90" alt="Odu Labs" />
+<img src="assets/logo.svg" alt="Odu Labs Logo" width="90" />
 
 > *“Ojú rí, ọkàn wádìí.”*  
 > *(The eye sees, the mind investigates.)*
