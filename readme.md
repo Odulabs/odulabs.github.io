@@ -2,7 +2,7 @@
 
 <img src="assets/logo.svg" alt="Odu Labs Logo" width="90" />
 
-> *“Ojú rí, ọkàn wádìí.”*  
+> *Ojú rí, ọkàn wádìí.*  
 > *(The eye sees, the mind investigates.)*
 
 **The open research hub, engineering laboratory, and computational codex of [Samsondeen Mukaila (Oluyanju)](https://linkedin.com/in/mukailasam)**
