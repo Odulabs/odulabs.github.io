@@ -39,6 +39,6 @@ textarea {
 /* Hide "- powered by giscus" while keeping "0 comments" */
 .gsc-comments-count > span,
 .gsc-comments-count > a,
-a[href="https://giscus.app"] {
+a[href*="giscus.app"] {
   display: none !important;
 }
