@@ -70,10 +70,9 @@ a[href*="giscus.app"] {
 }
 
 /* Hide ONLY the Markdown (M↓) icon inside the comment box */
+.gsc-comment-box-textarea-extras,
 .gsc-comment-box-md-toolbar,
-.gsc-comment-box a[href*="markdown"],
-.gsc-comment-box a[href*="https://github.com"],
-.gsc-comment-box a[href*="https://github.com"] {
+.gsc-comment-box a[target="_blank"] {
   display: none !important;
 }
 
