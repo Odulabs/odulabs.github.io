@@ -42,3 +42,11 @@ textarea {
 a[href*="giscus.app"] {
   display: none !important;
 }
+
+/* Hide "- powered by" while keeping the comment count visible */
+.gsc-comments-count > em,
+.gsc-header > div:first-child > em,
+.gsc-header > div:first-child > span {
+  display: none !important;
+}
+
