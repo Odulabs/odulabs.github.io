@@ -50,3 +50,21 @@ a[href*="giscus.app"] {
   display: none !important;
 }
 
+
+/* Change the "reactions" heading above to "waasere" */
+.gsc-reactions-count {
+  font-size: 0 !important;
+}
+
+.gsc-reactions-count::before {
+  content: "Wàá ṣere";
+  font-size: 0.875rem !important;
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Hide all other emojis in the picker popup, keeping only 👍 (Like) */
+.gsc-reactions-popover button:not(:first-child),
+.gsc-direct-reaction-buttons > button:not(:first-child) {
+  display: none !important;
+}
