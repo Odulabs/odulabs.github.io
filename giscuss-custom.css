@@ -68,3 +68,11 @@ a[href*="giscus.app"] {
 .gsc-direct-reaction-buttons > button:not(:first-child) {
   display: none !important;
 }
+
+/* Hide the Markdown (M↓) icon in the comment textarea */
+.gsc-comment-box-md-toolbar,
+a[href*="https://github.com"],
+a[href*="https://github.com"][href*="markdown"] {
+  display: none !important;
+}
+
