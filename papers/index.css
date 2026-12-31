@@ -47,49 +47,10 @@ body {
     margin-bottom: 35px;
 }
 
-.terminal-header {
-    background: #0d1117;
-    padding: 12px 15px;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    border-bottom: 1px solid var(--border);
-}
 
-.dot {
-    width: 12px;
-    height: 12px;
-    border-radius: 50%;
-}
-
-.red {
-    background: #ff5f56;
-}
-
-.yellow {
-    background: #ffbd2e;
-}
 
 .green {
     background: #27c93f;
-}
-
-.terminal-title {
-    font-size: 0.8rem;
-    color: var(--dim-text);
-    margin-left: 10px;
-}
-
-.terminal-body {
-    padding: 25px 20px;
-    font-size: 0.9rem;
-    line-height: 1.7;
-}
-
-.cursor {
-    color: var(--accent);
-    font-weight: bold;
-    margin-right: 8px;
 }
 
 .paper-block {
