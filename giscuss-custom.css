@@ -1,15 +1,19 @@
 @import url("https://giscus.app");
 
 main {
-  /* Match your blog's cool-gray canvas and dark text */
   --color-canvas-default: transparent;
-  --color-canvas-overlay: #e5e7eb;
-  --color-canvas-inset: #f3f4f6;
+  --color-canvas-overlay: #f3f4f6;
+  --color-canvas-inset: #ffffff;
   --color-canvas-subtle: #e5e7eb;
   --color-border-default: #1f2937;
-  --color-border-muted: #9ca3af;
+  --color-border-muted: #4b5563;
   --color-fg-default: #111827;
-  --color-fg-muted: #4b5563;
+  --color-fg-muted: #374151;
+  --color-fg-subtle: #4b5563;
+  --color-btn-text: #111827;
+  --color-btn-bg: #f3f4f6;
+  --color-btn-border: #1f2937;
+  --color-btn-primary-text: #ffffff;
   --color-btn-primary-bg: #111827;
   --color-btn-primary-hover-bg: #374151;
   --color-btn-primary-border: #111827;
@@ -17,7 +21,7 @@ main {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace !important;
 }
 
-/* Square off rounded corners to match your image frame */
+/* Crisp dark borders and square corners matching your blog */
 .gsc-comment-box,
 .gsc-comment,
 .gsc-timeline,
@@ -27,8 +31,14 @@ textarea {
   font-family: inherit !important;
 }
 
-/* Hide "- powered by giscus" */
-.gsc-header > div:first-child > span,
-.gsc-header > div:first-child > a {
+.gsc-comment-box {
+  border: 1px solid #1f2937 !important;
+  background-color: #f9fafb !important;
+}
+
+/* Hide "- powered by giscus" while keeping "0 comments" */
+.gsc-comments-count > span,
+.gsc-comments-count > a,
+a[href="https://giscus.app"] {
   display: none !important;
 }
